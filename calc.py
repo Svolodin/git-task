@@ -1,4 +1,5 @@
-# Автор: ...
+# Автор: Володин Сергей
+import math
 
 def add(a, b):
     return a + b
@@ -9,8 +10,10 @@ def subtract(a, b):
 
 
 def multiply(a, b):
-    # TODO: не реализовано
-    return None
+    return a*b
+
+def sqrt(x: float) -> float:
+    return math.sqrt(x)
 
 
 if __name__ == "__main__":
